@@ -1,0 +1,5 @@
+NGV ADVOCACIA — proposta de redesign independente.
+Publicação: extraia o ZIP e envie todos os arquivos soltos à raiz do repositório. Em Settings > Pages, escolha Deploy from a branch > main > /(root). Não necessita backend. Mapa e WhatsApp exigem internet. Formulário abre mensagem, não envia nem armazena automaticamente.
+Fontes: https://www.direitodasfamilias.com/ ; /quem-sou ; /services-6 ; /o-escrit%C3%B3rio ; artigo sobre coparentalidade no site original.
+Inscrição OAB/SP 418.240 encontrada em publicação judicial reproduzida no Escavador; confirmar inscrição ativa no Cadastro Nacional dos Advogados e dados do escritório antes da publicação oficial. Não divulgar como site oficial sem autorização. Retirar a nota de proposta e noindex apenas após aprovação.
+Imagens: familia.webp, dialogo.webp, acolhimento.webp e recomeco.webp são ilustrações geradas por IA, não retratam Nanci, seus clientes ou instalações reais. Logo SVG é proposta tipográfica. Não foi possível baixar as fotos originais do Wix. O texto é uma adaptação institucional da fonte; não substitui o blog/fórum existentes. O artigo permanece vinculado ao original.
